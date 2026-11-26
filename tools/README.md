@@ -14,4 +14,4 @@ The Framework defines requirements, while these scripts implement particular ste
 | `instance/structured_oim.py` | Part 3 | Structured xBRL-CSV report serialization |
 | `instance/tuple_binding.py` | Parts 1, 2 | Structured CSV/HMD/overlay-based Tuple conversion, distinct from instance_core View path |
 
-Run tools from an explicitly chosen project root and with accepted source version; use a new WORK output path. Details: [semantic model](../semantic-model/README.md), [Tavi discussion draft](../tavi-poc/README.md), [COR View1](instance/README_COR_VIEW1.md). Experimental discussion draft based on Tavi PWD 2026-09-01; formal conformance has not been established.
+Run tools from an explicitly chosen project root with the required source version; use a new output path. Details: [semantic model](../semantic-model/README.md), [Tavi discussion draft](../tavi-poc/README.md), [COR View1](instance/README_COR_VIEW1.md). Experimental discussion draft based on Tavi PWD 2026-09-01; formal conformance has not been established.

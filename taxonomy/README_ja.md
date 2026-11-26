@@ -2,10 +2,7 @@
 
 # 公開タクソノミ
 
-`taxonomy/`はモデル別の正式HMDに基づくTuple／OIMの独立タクソノミを収録します。Journal Entry Tavi議論用候補は`tavi-poc/`の別scopeです。共通Viewから3形式のインスタンスを生成する統一工程は今後の対象です。
-
-
-
+`taxonomy/`はモデル別の正式HMDに基づくTuple／OIMの独立タクソノミを収録します。Journal Entry Tavi議論用候補は`tavi-poc/`の別scopeです。共通Viewから3形式のインスタンスを生成する統一工程は、このパッケージの範囲外です。
 
 このディレクトリには、独立したXBRL 2.1 Tuple／OIMタクソノミと、実験的なTavi JSONタクソノミを収録しています。
 
@@ -19,6 +16,6 @@
 
 ## Tavi JSON
 
-Tavi PWD 2026-09-01を参照した議論用試作。正式適合性は未確認。 唯一のTavi公開対象は[Journal Entry JSON](../tavi-poc/taxonomy/tavi-tax.json)です。Table Templateを内包します。[静的Viewer](https://pontsoleil.github.io/XBRL_GL_Next/viewer/tavi-viewer.html)は正式な適合性検証器ではありません。
+Tavi PWD 2026-09-01に基づく議論用試作であり、正式適合性は確認されていません。[Journal Entry PoC](../tavi-poc/README_ja.md)は共通CORと用途別PLTのTaxonomyを使用します。Table TemplateはInstance Moduleに定義します。[Tavi Viewer](https://www.sambuichi.jp/docs/?file=XBRL_GL_Next/tavi-poc/viewer/tavi-viewer.html)はソースとCSVの閲覧用であり、正式な適合性検証器ではありません。
 
 公開条件と出所については[第三者資料の注意事項](../THIRD_PARTY_NOTICES_ja.md)を参照してください。

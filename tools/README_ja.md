@@ -7,4 +7,4 @@
 - Part 1／2／3：`taxonomy/xBRLGL_TaxonomyGenerator.py` はHMDからTuple／OIM DTSを生成。`datatype_binding.py`等は対応するBindingを実装。
 - Part 2／3：`instance/instance_core.py`と`structured_oim.py`は受入済みView等に基づくインスタンス処理（対応範囲は各仕様で確認）。
 
-[英語版の一覧表](README.md)と[Journal Entry議論用候補](../tavi-poc/README_ja.md)を参照してください。旧4モデル生成器は公開から撤回しました。
+[英語版の一覧表](README.md)と[Journal Entry議論用候補](../tavi-poc/README_ja.md)を参照してください。

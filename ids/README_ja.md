@@ -6,6 +6,6 @@
 - `tuple/`：XBRL 2.1のXMLインスタンス。XMLファイルが入口です。
 - `oim/`：CSVと対応するJSONメタデータからなるxBRL-CSVレポート。**JSONメタデータが入口**で、CSVと不可分です。
 
-対応する独立タクソノミは[`taxonomy/`](../taxonomy/)を参照してください。過去の検証結果は、今回の新規検証結果ではありません。
+対応する独立タクソノミは[`taxonomy/`](../taxonomy/)を参照してください。
 
-[`tavi-poc/instance/`](../tavi-poc/instance/)は別のPoCです。View定義からの汎用Taviインスタンス自動生成は未確認です。
+[`tavi-poc/instance/`](../tavi-poc/instance/)は別のPoCです。これらは用途別の例であり、View定義から任意のTaviインスタンスを生成する汎用インターフェースではありません。

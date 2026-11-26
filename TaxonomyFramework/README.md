@@ -18,7 +18,3 @@ These documents are collaborative review drafts. Their publication does not impl
 | Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.pdf) |
 
 Part 1 defines semantic modelling and taxonomy foundations. Parts 2 and 3 address the Tuple and OIM palettes; Part 4 addresses aligned pools and extension governance; Part 5 addresses the Tavi palette. Publication of a document does not establish implementation or Tavi conformance.
-
-## Historical Phase 1 inventory
-
-[INVENTORY.md](INVENTORY.md) preserves the Phase 1 sample record, including historical filenames, raw SHA-256 values and validation results. Those entries do not identify or validate the current 6 November 2026 documents listed above.

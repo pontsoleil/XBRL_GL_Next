@@ -10,6 +10,6 @@ The common meaning layer is defined in Taxonomy Framework **Part 1**. **COR** an
 4. Reviewed LHM → formal 18-column `value_domain` HMD via Post-Graph Walk (`post_graphwalk.py`).
 5. The selected formal HMD is input to the Tuple/OIM taxonomy generator; the separately scoped Tavi discussion candidate is described in `tavi-poc/README.md`. This generator does **not** repeat Specialisation/Graph Walk.
 
-Review `FSM/`, `BSM/`, `LHM/`, `HMD/`, and `views/` in their distinct roles. The four accepted Tavi source HMDs are model-specific (460/482/470/787 rows), and the old published COR/BTX HMDs are not automatically identical to their 2026-10-26 successors. The corresponding historical revision and SHA evidence remains in WORK; the four-model Tavi publication and guide are withdrawn.
+Review `FSM/`, `BSM/`, `LHM/`, `HMD/`, and `views/` in their distinct roles. Model-specific HMD inputs must not be combined merely because their filenames or concepts are similar.
 
 View-defined instance generation is a separate workstream; no generic Tavi instance automation is claimed here.

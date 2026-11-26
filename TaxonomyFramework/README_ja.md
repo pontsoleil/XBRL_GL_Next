@@ -18,7 +18,3 @@ Framework文書本文は英語の共同レビュー用公開草案です。本�
 | Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.pdf) |
 
 Part 1は意味モデリングとタクソノミの基盤、Part 2はTuple、Part 3はOIM、Part 4はAligned Poolと拡張ガバナンス、Part 5はTaviパレットを扱います。文書の公開は実装の適合性やTaviへの正式適合性の確認を意味しません。
-
-## Phase 1の履歴記録
-
-[INVENTORY.md](INVENTORY.md)は、Phase 1サンプルの旧ファイル名、過去のraw SHA-256、検証結果を保持した履歴です。これらは上表の2026年11月6日版公開文書の同一性・検証結果を示すものではありません。

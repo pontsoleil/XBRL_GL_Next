@@ -4,8 +4,9 @@
 
 Tavi関連データを表示する静的HTMLのデモを公開しています。公開済みページは直接閲覧できます。現行の公開ツールには、ローカルHTML Viewer生成プログラムは含まれません。
 
-- [Tavi Viewer](https://pontsoleil.github.io/XBRL_GL_Next/viewer/tavi-viewer.html)
+- [Tavi Viewer](https://www.sambuichi.jp/docs/?file=XBRL_GL_Next/tavi-poc/viewer/tavi-viewer.html) — Instance Module、COR／PLTのソース、CSVの閲覧用です。
+- [XII Model Viewer](https://www.sambuichi.jp/tavi-demo/viewer/model-viewer.html) — モデル、Fact、診断結果の探索用です。
 
-これらは表示用デモであり、正式なTavi検証ツールではありません。taxonomyの意味解釈、factの選択、Propertiesとの連動は行いません。
+これらは表示・探索用デモであり、正式なTavi適合性検証器ではありません。
 
-Tavi PWD 2026-09-01を参照した議論用試作。正式適合性は未確認。 [Journal Entry JSON](../../tavi-poc/taxonomy/tavi-tax.json)はTable Templateを内包します。旧4モデル生成器と旧メタデータは撤回しました。Viewerは既存UIを保ち、議論用候補ソースを表示します。
+Tavi PWD 2026-09-01に基づく議論用試作であり、正式適合性は確認されていません。[Journal Entry PoC](../../tavi-poc/README_ja.md)は共通CORと用途別PLTのTaxonomyを使用します。18列のTable Templateは各Instance Moduleの `xbrlModel.tableTemplates` に定義します。
