@@ -10,11 +10,11 @@ These documents are collaborative review drafts. Their publication does not impl
 
 | Document | DOCX | PDF |
 | --- | --- | --- |
-| Requirements Specification | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Requirements_Specification.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Requirements_Specification.pdf) |
-| Part 1: Semantic Modelling and Taxonomy Foundations | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part1_Semantic_Modelling_and_Taxonomy_Foundations.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part1_Semantic_Modelling_and_Taxonomy_Foundations.pdf) |
-| Part 2: Tuple Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part2_Tuple_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part2_Tuple_Palette_Taxonomy.pdf) |
-| Part 3: OIM Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part3_OIM_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part3_OIM_Palette_Taxonomy.pdf) |
-| Part 4: Aligned Pool and Extension Governance | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part4_Aligned_Pool_and_Extension_Governance.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part4_Aligned_Pool_and_Extension_Governance.pdf) |
-| Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.pdf) |
+| Requirements Specification | [DOCX](XBRL_GL_Next_Requirements_Specification.docx) | [PDF](XBRL_GL_Next_Requirements_Specification.pdf) |
+| Part 1: Semantic Modelling and Taxonomy Foundations | [DOCX](XBRL_GL_Next_Part1_Semantic_Modelling_and_Taxonomy_Foundations.docx) | [PDF](XBRL_GL_Next_Part1_Semantic_Modelling_and_Taxonomy_Foundations.pdf) |
+| Part 2: Tuple Palette Taxonomy | [DOCX](XBRL_GL_Next_Part2_Tuple_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part2_Tuple_Palette_Taxonomy.pdf) |
+| Part 3: OIM Palette Taxonomy | [DOCX](XBRL_GL_Next_Part3_OIM_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part3_OIM_Palette_Taxonomy.pdf) |
+| Part 4: Aligned Pool and Extension Governance | [DOCX](XBRL_GL_Next_Part4_Aligned_Pool_and_Extension_Governance.docx) | [PDF](XBRL_GL_Next_Part4_Aligned_Pool_and_Extension_Governance.pdf) |
+| Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part5_Tavi_Palette_Taxonomy.pdf) |
 
 Part 1 defines semantic modelling and taxonomy foundations. Parts 2 and 3 address the Tuple and OIM palettes; Part 4 addresses aligned pools and extension governance; Part 5 addresses the Tavi palette. Publication of a document does not establish implementation or Tavi conformance.

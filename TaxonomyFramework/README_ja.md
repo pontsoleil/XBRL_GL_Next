@@ -10,11 +10,11 @@ Framework文書本文は英語の共同レビュー用公開草案です。本�
 
 | 文書 | DOCX | PDF |
 | --- | --- | --- |
-| Requirements Specification | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Requirements_Specification.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Requirements_Specification.pdf) |
-| Part 1: Semantic Modelling and Taxonomy Foundations | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part1_Semantic_Modelling_and_Taxonomy_Foundations.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part1_Semantic_Modelling_and_Taxonomy_Foundations.pdf) |
-| Part 2: Tuple Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part2_Tuple_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part2_Tuple_Palette_Taxonomy.pdf) |
-| Part 3: OIM Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part3_OIM_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part3_OIM_Palette_Taxonomy.pdf) |
-| Part 4: Aligned Pool and Extension Governance | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part4_Aligned_Pool_and_Extension_Governance.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part4_Aligned_Pool_and_Extension_Governance.pdf) |
-| Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Taxonomy_Framework_Part5_Tavi_Palette_Taxonomy.pdf) |
+| Requirements Specification | [DOCX](XBRL_GL_Next_Requirements_Specification.docx) | [PDF](XBRL_GL_Next_Requirements_Specification.pdf) |
+| Part 1: Semantic Modelling and Taxonomy Foundations | [DOCX](XBRL_GL_Next_Part1_Semantic_Modelling_and_Taxonomy_Foundations.docx) | [PDF](XBRL_GL_Next_Part1_Semantic_Modelling_and_Taxonomy_Foundations.pdf) |
+| Part 2: Tuple Palette Taxonomy | [DOCX](XBRL_GL_Next_Part2_Tuple_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part2_Tuple_Palette_Taxonomy.pdf) |
+| Part 3: OIM Palette Taxonomy | [DOCX](XBRL_GL_Next_Part3_OIM_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part3_OIM_Palette_Taxonomy.pdf) |
+| Part 4: Aligned Pool and Extension Governance | [DOCX](XBRL_GL_Next_Part4_Aligned_Pool_and_Extension_Governance.docx) | [PDF](XBRL_GL_Next_Part4_Aligned_Pool_and_Extension_Governance.pdf) |
+| Part 5: Tavi Palette Taxonomy | [DOCX](XBRL_GL_Next_Part5_Tavi_Palette_Taxonomy.docx) | [PDF](XBRL_GL_Next_Part5_Tavi_Palette_Taxonomy.pdf) |
 
 Part 1は意味モデリングとタクソノミの基盤、Part 2はTuple、Part 3はOIM、Part 4はAligned Poolと拡張ガバナンス、Part 5はTaviパレットを扱います。文書の公開は実装の適合性やTaviへの正式適合性の確認を意味しません。
