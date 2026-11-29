@@ -28,6 +28,8 @@
     ]
   },
   "xbrlModel": {
+    "frameworkName": "XBRL GL Next",
+    "version": "2026-11-19 - This example uses the 19 November 2026 versions of the COR and PLT taxonomy modules.",
     "name": "plt:accountingEntriesJournalCSVInstance",
     "importedTaxonomies": [
       {

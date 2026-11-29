@@ -26,8 +26,8 @@
     },
     "xbrlModel": {
         "name": "plt:accountingEntriesJournalPoC",
-        "frameworkName": "XBRL GL Next — Tavi PWD 2026-09-01 Journal Entry PoC — PLT binding",
-        "version": "2026-11-01-18-column-three-level-candidate",
+        "frameworkName": "XBRL GL Next",
+        "version": "2026-11-19 - This example uses the 19 November 2026 versions of the COR and PLT taxonomy modules.",
         "importedTaxonomies": [
             {
                 "xbrlModelName": "cor:accountingEntriesConceptsPoC"
