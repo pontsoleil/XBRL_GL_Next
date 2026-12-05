@@ -1,0 +1,224 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/PWD/2026-09-01/module",
+    "namespaces": {
+      "cor": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/cor",
+      "bus": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/bus",
+      "ehm": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/ehm",
+      "lnk": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/lnk",
+      "muc": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/muc",
+      "taf": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/taf",
+      "plt": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/plt",
+      "xbrl": "https://xbrl.org/PWD/2026-09-01",
+      "xbrli": "https://xbrl.org/2025/instance",
+      "xs": "http://www.w3.org/2001/XMLSchema",
+      "xbrlr": "https://xbrl.org/PWD/2026-09-01/report",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "ent": "http://example.com"
+    },
+    "documentNamespacePrefix": "plt",
+    "importMapping": {
+      "plt:accountingEntriesJournalPoC": "https://www.sambuichi.jp/tavi-demo/je_coa/taxonomy/tavi-plt-tax.json"
+
+    },
+    "sourceMappings": [
+      {
+        "sourceName": "plt:accountingEntriesJournalCSVSource",
+        "url": "https://www.sambuichi.jp/tavi-demo/je_coa/instance/journalEntries.csv"
+      },
+      {
+        "sourceName": "plt:chartOfAccountsCSVSource",
+        "url": "https://www.sambuichi.jp/tavi-demo/je_coa/instance/chartOfAccounts.csv"
+      }
+    ]
+  },
+  "xbrlModel": {
+    "name": "plt:accountingEntriesJournalCSVInstance",
+    "frameworkName": "XBRL GL Next",
+    "version": "2026-12-05 - Two-source CoA Candidate; native validation pending",
+    "importedTaxonomies": [
+      {
+        "xbrlModelName": "plt:accountingEntriesJournalPoC"
+      }
+    ],
+    "factMaps": [
+      {
+        "name": "plt:accountingEntriesJournalCSVMap",
+        "templateName": "plt:accountingEntriesJournalInstance20Columns"
+      },
+      {
+        "name": "plt:chartOfAccountsCSVMap",
+        "templateName": "plt:chartOfAccountsInstance3Columns"
+      }
+    ],
+    "factSources": [
+      {
+        "name": "plt:accountingEntriesJournalCSVSource",
+        "factMapName": "plt:accountingEntriesJournalCSVMap"
+      },
+      {
+        "name": "plt:chartOfAccountsCSVSource",
+        "factMapName": "plt:chartOfAccountsCSVMap"
+      }
+    ],
+    "tableTemplates": [
+      {
+        "name": "plt:accountingEntriesJournalInstance20Columns",
+        "columns": [
+          {
+            "columnName": "dAccountingEntries"
+          },
+          {
+            "columnName": "dEntryHeader"
+          },
+          {
+            "columnName": "dEntryDetail"
+          },
+          {
+            "columnName": "documentInformationDocumentType",
+            "factDimensions": {
+              "xbrl:concept": "cor:documentInformationDocumentType"
+            }
+          },
+          {
+            "columnName": "auditNumber",
+            "factDimensions": {
+              "xbrl:concept": "cor:auditNumber"
+            }
+          },
+          {
+            "columnName": "defaultCurrency",
+            "factDimensions": {
+              "xbrl:concept": "cor:defaultCurrency"
+            }
+          },
+          {
+            "columnName": "periodCoveredStart",
+            "factDimensions": {
+              "xbrl:concept": "cor:periodCoveredStart"
+            }
+          },
+          {
+            "columnName": "periodCoveredEnd",
+            "factDimensions": {
+              "xbrl:concept": "cor:periodCoveredEnd"
+            }
+          },
+          {
+            "columnName": "periodType",
+            "factDimensions": {
+              "xbrl:concept": "cor:periodType"
+            }
+          },
+          {
+            "columnName": "entityPartyId",
+            "factDimensions": {
+              "xbrl:concept": "cor:entityPartyId"
+            }
+          },
+          {
+            "columnName": "entityPartyName",
+            "factDimensions": {
+              "xbrl:concept": "cor:entityPartyName"
+            }
+          },
+          {
+            "columnName": "entryNumber",
+            "factDimensions": {
+              "xbrl:concept": "cor:entryId"
+            }
+          },
+          {
+            "columnName": "entryDate",
+            "factDimensions": {
+              "xbrl:concept": "cor:headerEntryDate"
+            }
+          },
+          {
+            "columnName": "totalDebit",
+            "factDimensions": {
+              "xbrl:concept": "cor:totalDebits",
+              "xbrl:unit": "iso4217:JPY"
+            },
+            "decimals": 0
+          },
+          {
+            "columnName": "totalCredit",
+            "factDimensions": {
+              "xbrl:concept": "cor:totalCredits",
+              "xbrl:unit": "iso4217:JPY"
+            },
+            "decimals": 0
+          },
+          {
+            "columnName": "drCrIndicator",
+            "factDimensions": {
+              "xbrl:concept": "cor:debitCreditIndicator"
+            }
+          },
+          {
+            "columnName": "accountCode",
+            "factDimensions": {
+              "xbrl:concept": "cor:accountNumber"
+            }
+          },
+          {
+            "columnName": "accountName",
+            "factDimensions": {
+              "xbrl:concept": "cor:accountDescription"
+            }
+          },
+          {
+            "columnName": "amount",
+            "factDimensions": {
+              "xbrl:concept": "cor:monetaryAmount",
+              "xbrl:unit": "iso4217:JPY"
+            },
+            "decimals": 0
+          },
+          {
+            "columnName": "description",
+            "factDimensions": {
+              "xbrl:concept": "cor:entryDetailDescription"
+            }
+          }
+        ],
+        "factDimensions": {
+          "plt:dAccountingEntries": "$dAccountingEntries",
+          "plt:dEntryHeader": "$dEntryHeader",
+          "plt:dEntryDetail": "$dEntryDetail",
+          "xbrl:period": "2026-04-01/2027-03-31",
+          "xbrl:entity": "ent:ABC123"
+        }
+      },
+      {
+        "name": "plt:chartOfAccountsInstance3Columns",
+        "columns": [
+          {
+            "columnName": "accountNumber",
+            "factDimensions": {
+              "xbrl:concept": "cor:accountNumber"
+            }
+          },
+          {
+            "columnName": "accountDescription",
+            "factDimensions": {
+              "xbrl:concept": "cor:accountDescription"
+            }
+          },
+          {
+            "columnName": "accountClassificationDescription",
+            "factDimensions": {
+              "xbrl:concept": "cor:accountClassificationDescription"
+            }
+          }
+        ],
+        "factDimensions": {
+          "plt:dAccount": "$accountNumber",
+          "xbrl:period": "2026-04-01/2027-03-31",
+          "xbrl:entity": "ent:ABC123"
+        }
+      }
+    ]
+  }
+}

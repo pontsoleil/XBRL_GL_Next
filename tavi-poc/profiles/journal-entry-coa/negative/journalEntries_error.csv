@@ -1,0 +1,10 @@
+dAccountingEntries,dEntryHeader,dEntryDetail,documentInformationDocumentType,auditNumber,defaultCurrency,periodCoveredStart,periodCoveredEnd,periodType,entityPartyId,entityPartyName,entryNumber,entryDate,totalDebit,totalCredit,drCrIndicator,accountCode,accountName,amount,description
+1,,,,,iso4217:JPY,2026-04-01,2027-03-31,duration,ABC123,Example Co.,,,,,,,,,
+1,1,,,,,,,,,,JE001,2026-10-10,11000,11000,,,,,
+1,1,1,,,,,,,,,,,,,Dr,10A100999,AccountsReceivableTrade,11000,Sale of merchandise incl. 10% VAT
+1,1,2,,,,,,,,,,,,,Cr,10D100100,GrossSalesRevOA,10000,Merchandise sale - net
+1,1,3,,,,,,,,,,,,,Cr,10B100890,SuspenseReceiptOfConsumptionTaxes,1000,Output VAT 10% on sale
+1,2,,,,,,,,,,JE002,2026-10-11,5500,5500,,,,,
+1,2,1,,,,,,,,,,,,,Dr,10E100130,CostOfPurchasedGoods,5000,Purchase of merchandise - net
+1,2,2,,,,,,,,,,,,,Dr,10A100850-1,Input consumption tax,500,Input VAT 10% on purchase
+1,2,3,,,,,,,,,,,,,Cr,10B100040,AccountsPayableTrade,5500,Purchase of merchandise incl. 10% VAT

@@ -1,0 +1,565 @@
+{
+  "documentInfo": {
+    "documentType": "https://xbrl.org/PWD/2026-09-01/module",
+    "namespaces": {
+      "cor": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/cor",
+      "bus": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/bus",
+      "ehm": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/ehm",
+      "lnk": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/lnk",
+      "muc": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/muc",
+      "taf": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/taf",
+      "xbrl": "https://xbrl.org/PWD/2026-09-01",
+      "xbrli": "https://xbrl.org/2025/instance",
+      "xbrlm": "https://xbrl.org/PWD/2026-09-01/model",
+      "utr": "https://xbrl.org/PWD/2026-09-01/utr",
+      "xbrlr": "https://xbrl.org/PWD/2026-09-01/report",
+      "xs": "http://www.w3.org/2001/XMLSchema",
+      "ref": "https://xbrl.org/PWD/2026-09-01/ref",
+      "iso4217": "http://www.xbrl.org/2003/iso4217",
+      "ent": "http://example.com",
+      "plt": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/plt"
+    },
+    "documentNamespacePrefix": "plt",
+    "importMapping": {
+      "cor:accountingEntriesConceptsPoC": "https://www.sambuichi.jp/tavi-demo/je_coa/taxonomy/tavi-cor-tax.json"
+    }
+  },
+  "xbrlModel": {
+    "name": "plt:accountingEntriesJournalPoC",
+    "frameworkName": "XBRL GL Next",
+    "version": "2026-12-05 - Journal Entry and CoA Candidate based on supplied PLT",
+    "importedTaxonomies": [
+      {
+        "xbrlModelName": "cor:accountingEntriesConceptsPoC"
+      }
+    ],
+    "domainClasses": [
+      {
+        "name": "plt:dAccountingEntriesDomainClass",
+        "allowedDomainItem": "xs:integer"
+      },
+      {
+        "name": "plt:dEntryHeaderDomainClass",
+        "allowedDomainItem": "xs:integer"
+      },
+      {
+        "name": "plt:dEntryDetailDomainClass",
+        "allowedDomainItem": "xs:integer"
+      },
+      {
+        "name": "plt:dAccountDomainClass",
+        "allowedDomainItem": "xs:string"
+      }
+    ],
+    "dimensions": [
+      {
+        "name": "plt:dAccountingEntries",
+        "domainClass": "plt:dAccountingEntriesDomainClass"
+      },
+      {
+        "name": "plt:dEntryHeader",
+        "domainClass": "plt:dEntryHeaderDomainClass"
+      },
+      {
+        "name": "plt:dEntryDetail",
+        "domainClass": "plt:dEntryDetailDomainClass"
+      },
+      {
+        "name": "plt:dAccount",
+        "domainClass": "plt:dAccountDomainClass"
+      }
+    ],
+    "cubes": [
+      {
+        "name": "plt:h_accountingEntries",
+        "cubeDimensions": [
+          {
+            "dimension": "xbrl:concept",
+            "domainNetwork": "plt:domain_accountingEntries"
+          },
+          {
+            "dimension": "plt:dAccountingEntries",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:period",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:entity"
+          },
+          {
+            "dimension": "xbrl:unit",
+            "optional": true
+          }
+        ],
+        "cubeNetworks": [
+          "plt:journalEntriesPresentation"
+        ]
+      },
+      {
+        "name": "plt:h_entryHeader",
+        "cubeDimensions": [
+          {
+            "dimension": "xbrl:concept",
+            "domainNetwork": "plt:domain_entryHeader"
+          },
+          {
+            "dimension": "plt:dAccountingEntries",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "plt:dEntryHeader",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:period",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:entity"
+          },
+          {
+            "dimension": "xbrl:unit",
+            "optional": true
+          }
+        ],
+        "cubeNetworks": [
+          "plt:journalEntriesPresentation"
+        ]
+      },
+      {
+        "name": "plt:h_entryDetail",
+        "cubeDimensions": [
+          {
+            "dimension": "xbrl:concept",
+            "domainNetwork": "plt:domain_entryDetail"
+          },
+          {
+            "dimension": "plt:dAccountingEntries",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "plt:dEntryHeader",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "plt:dEntryDetail",
+            "domainDataType": "xs:integer",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:period",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:entity"
+          },
+          {
+            "dimension": "xbrl:unit",
+            "optional": true
+          }
+        ],
+        "cubeNetworks": [
+          "plt:journalEntriesPresentation",
+          "plt:journalAccountReference"
+        ]
+      },
+      {
+        "name": "plt:h_account",
+        "cubeDimensions": [
+          {
+            "dimension": "xbrl:concept",
+            "domainNetwork": "plt:domain_account"
+          },
+          {
+            "dimension": "plt:dAccount",
+            "domainDataType": "xs:string",
+            "typedSort": "asc",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:period",
+            "optional": false
+          },
+          {
+            "dimension": "xbrl:entity"
+          },
+          {
+            "dimension": "xbrl:unit",
+            "optional": true
+          }
+        ],
+        "cubeNetworks": [
+          "plt:chartOfAccountsPresentation"
+        ]
+      }
+    ],
+    "networks": [
+      {
+        "name": "plt:journalEntriesPresentation",
+        "relationshipTypeName": "xbrl:parent-child",
+        "relationships": [
+          {
+            "source": "xbrl:rootSource",
+            "target": "plt:accountingEntries",
+            "order": 1
+          },
+          {
+            "source": "plt:accountingEntries",
+            "target": "cor:documentInformation",
+            "order": 1
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:documentInformationDocumentType",
+            "order": 1
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:auditNumber",
+            "order": 2
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:defaultCurrency",
+            "order": 3
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:periodCoveredStart",
+            "order": 4
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:periodCoveredEnd",
+            "order": 5
+          },
+          {
+            "source": "cor:documentInformation",
+            "target": "cor:periodType",
+            "order": 6
+          },
+          {
+            "source": "plt:accountingEntries",
+            "target": "cor:entityParty",
+            "order": 2
+          },
+          {
+            "source": "cor:entityParty",
+            "target": "cor:entityPartyId",
+            "order": 1
+          },
+          {
+            "source": "cor:entityParty",
+            "target": "cor:entityPartyName",
+            "order": 2
+          },
+          {
+            "source": "plt:accountingEntries",
+            "target": "plt:entryHeader",
+            "order": 3
+          },
+          {
+            "source": "plt:entryHeader",
+            "target": "cor:headerEntryDate",
+            "order": 1
+          },
+          {
+            "source": "plt:entryHeader",
+            "target": "cor:entryId",
+            "order": 2
+          },
+          {
+            "source": "plt:entryHeader",
+            "target": "cor:totalDebits",
+            "order": 3
+          },
+          {
+            "source": "plt:entryHeader",
+            "target": "cor:totalCredits",
+            "order": 4
+          },
+          {
+            "source": "plt:entryHeader",
+            "target": "plt:entryDetail",
+            "order": 5
+          },
+          {
+            "source": "plt:entryDetail",
+            "target": "cor:debitCreditIndicator",
+            "order": 1
+          },
+          {
+            "source": "plt:entryDetail",
+            "target": "cor:accountNumber",
+            "order": 2
+          },
+          {
+            "source": "plt:entryDetail",
+            "target": "cor:accountDescription",
+            "order": 3
+          },
+          {
+            "source": "plt:entryDetail",
+            "target": "cor:monetaryAmount",
+            "order": 4
+          },
+          {
+            "source": "plt:entryDetail",
+            "target": "cor:entryDetailDescription",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "name": "plt:chartOfAccountsPresentation",
+        "relationshipTypeName": "xbrl:parent-child",
+        "relationships": [
+          {
+            "source": "xbrl:rootSource",
+            "target": "plt:account",
+            "order": 1
+          },
+          {
+            "source": "plt:account",
+            "target": "cor:accountNumber",
+            "order": 1
+          },
+          {
+            "source": "plt:account",
+            "target": "cor:accountDescription",
+            "order": 2
+          },
+          {
+            "source": "plt:account",
+            "target": "cor:accountClassificationDescription",
+            "order": 3
+          }
+        ]
+      },
+      {
+        "name": "plt:journalAccountReference",
+        "relationshipTypeName": "xbrl:concept-refDimension",
+        "relationships": [
+          {
+            "source": "xbrl:rootSource",
+            "target": "cor:accountNumber",
+            "order": 1
+          },
+          {
+            "source": "cor:accountNumber",
+            "target": "plt:dAccount",
+            "properties": [
+              {
+                "property": "xbrl:referenceCubeName",
+                "value": "plt:h_account"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "domainNetworks": [
+      {
+        "name": "plt:domain_accountingEntries",
+        "root": "xbrl:conceptDomain",
+        "relationships": [
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:documentInformationDocumentType",
+            "order": 1
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:auditNumber",
+            "order": 2
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:defaultCurrency",
+            "order": 3
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:periodCoveredStart",
+            "order": 4
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:periodCoveredEnd",
+            "order": 5
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:periodType",
+            "order": 6
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:entityPartyId",
+            "order": 7
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:entityPartyName",
+            "order": 8
+          }
+        ]
+      },
+      {
+        "name": "plt:domain_entryHeader",
+        "root": "xbrl:conceptDomain",
+        "relationships": [
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:headerEntryDate",
+            "order": 1
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:entryId",
+            "order": 2
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:totalDebits",
+            "order": 3
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:totalCredits",
+            "order": 4
+          }
+        ]
+      },
+      {
+        "name": "plt:domain_entryDetail",
+        "root": "xbrl:conceptDomain",
+        "relationships": [
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:debitCreditIndicator",
+            "order": 1
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:accountNumber",
+            "order": 2
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:accountDescription",
+            "order": 3
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:monetaryAmount",
+            "order": 4
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:entryDetailDescription",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "name": "plt:domain_account",
+        "root": "xbrl:conceptDomain",
+        "relationships": [
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:accountNumber",
+            "order": 1
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:accountDescription",
+            "order": 2
+          },
+          {
+            "source": "xbrl:conceptDomain",
+            "target": "cor:accountClassificationDescription",
+            "order": 3
+          }
+        ]
+      }
+    ],
+    "headings": [
+      {
+        "name": "plt:accountingEntries"
+      },
+      {
+        "name": "plt:entryHeader"
+      },
+      {
+        "name": "plt:entryDetail"
+      },
+      {
+        "name": "plt:account"
+      }
+    ],
+    "labels": [
+      {
+        "forObject": "plt:accountingEntries",
+        "labelType": "xbrl:label",
+        "language": "en",
+        "value": "Accounting Entries"
+      },
+      {
+        "forObject": "plt:accountingEntries",
+        "labelType": "xbrl:label",
+        "language": "ja",
+        "value": "【会計仕訳】"
+      },
+      {
+        "forObject": "plt:entryHeader",
+        "labelType": "xbrl:label",
+        "language": "en",
+        "value": "Entry_ Header"
+      },
+      {
+        "forObject": "plt:entryHeader",
+        "labelType": "xbrl:label",
+        "language": "ja",
+        "value": "【仕訳情報】"
+      },
+      {
+        "forObject": "plt:entryDetail",
+        "labelType": "xbrl:label",
+        "language": "en",
+        "value": "Entry_ Detail"
+      },
+      {
+        "forObject": "plt:entryDetail",
+        "labelType": "xbrl:label",
+        "language": "ja",
+        "value": "【仕訳明細】"
+      },
+      {
+        "forObject": "plt:account",
+        "labelType": "xbrl:label",
+        "language": "en",
+        "value": "Chart of Accounts"
+      },
+      {
+        "forObject": "plt:account",
+        "labelType": "xbrl:label",
+        "language": "ja",
+        "value": "勘定科目表"
+      }
+    ]
+  }
+}
