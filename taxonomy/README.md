@@ -2,6 +2,8 @@
 
 # Published taxonomy packages
 
+> Business Transactions (BT) is under development and temporarily excluded from this release.
+
 The `taxonomy/` directory contains the independent Tuple and OIM packages derived from formal model-specific HMDs. The Journal Entry Tavi discussion draft is separately scoped under `tavi-poc/`. The common View-to-three-instance workflow is outside this package.
 
 This directory contains published Tuple and OIM taxonomy packages.
@@ -9,7 +11,6 @@ This directory contains published Tuple and OIM taxonomy packages.
 ## Tuple and OIM
 
 - [`accounting-entries/`](accounting-entries/) — Accounting Entries (COR).
-- [`business-transactions/`](business-transactions/) — Business Transactions (BTX).
 - [`journal-entries/`](journal-entries/) — independently scoped journal-entry models.
 
 Select the entry point for the intended model and binding. Do not combine independently generated DTS trees merely because they use similarly named concepts. Module namespaces use `https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/{module}`; dates in filenames do not form part of these namespace URIs.

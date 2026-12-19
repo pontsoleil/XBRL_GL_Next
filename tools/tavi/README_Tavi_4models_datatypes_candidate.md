@@ -4,6 +4,8 @@ This is a historical interface reference for the four-model generator, not an in
 
 # HMD-to-Tavi taxonomy generator: four models
 
+> Business Transactions (BT) is under development and temporarily excluded from this release.
+
 The historical `hmd_to_tavi.py` interface generates one Tavi taxonomy JSON file from one accepted, 18-column HMD CSV. It uses Python 3.10 or later and the standard library. It does not generate instances, table templates or viewers, nor does it perform Specialisation or Graph Walk.
 
 This describes the HMD-to-Tavi generator used for the `taxonomy/tavi/` four-model output collection, not the independent Simple or HMD-view taxonomy and instance experiments in `tavi-poc/`. The common View-to-three-instance workflow is planned, not implemented here.
@@ -14,8 +16,8 @@ This describes the HMD-to-Tavi generator used for the `taxonomy/tavi/` four-mode
 | --- | --- | --- | --- |
 | COR | `cor:accountingEntries` | [`accounting-entries`](../../semantic-model/HMD/accounting-entries/XBRL_GL_Next_HMD_AccountingEntries_for_taxonomy.csv) | `taxonomy.json` |
 | COR-JPN | `jpn:accountingEntries` | [`accounting-entries-jpn`](../../semantic-model/HMD/accounting-entries-jpn/XBRL_GL_Next_HMD_AccountingEntries_for_taxonomy.csv) | `taxonomy.json` |
-| BTX | `btx:businessTransactions` | [`business-transactions`](../../semantic-model/HMD/business-transactions/XBRL_GL_Next_HMD_BusinessTransactions_for_taxonomy.csv) | `taxonomy.json` |
-| BTX-PINT | `pint:businessTransactions` | [`business-transactions-pint`](../../semantic-model/HMD/business-transactions-pint/XBRL_GL_Next_HMD_BusinessTransactions_for_taxonomy.csv) | `taxonomy.json` |
+| BTX | `btx:businessTransactions` | `business-transactions` | `taxonomy.json` |
+| BTX-PINT | `pint:businessTransactions` | `business-transactions-pint` | `taxonomy.json` |
 
 Each model is generated independently. Do not assume identical structure or types across roots. The input must be a formal HMD with the accepted 18 columns, including `value_domain`; a Reviewed LHM is not an alternative input.
 

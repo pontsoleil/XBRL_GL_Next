@@ -2,6 +2,8 @@
 
 # XBRL GL Next
 
+> Business Transactions (BT) is under development and temporarily excluded from this release.
+
 XBRL GL Next explores a common semantic foundation and purpose-specific **HMD palettes** that can be realised as XBRL 2.1 Tuple, OIM, or experimental Tavi JSON taxonomies. COR, BTX and AAA are reusable semantic **paint boxes**, not interchangeable instance formats. This repository is material for collaborative review, not a claim of formal adoption by any standards organisation.
 
 ## Status and project phases
@@ -32,7 +34,7 @@ See [semantic-model/README.md](semantic-model/README.md) for authority boundarie
 
 ## Taxonomies and examples
 
-- [taxonomy/README.md](taxonomy/README.md) — separate Accounting Entries, Business Transactions and Journal Entries Tuple/OIM DTS trees, and the separately scoped Journal Entry Tavi discussion draft.
+- [taxonomy/README.md](taxonomy/README.md) — separate Accounting Entries and Journal Entries Tuple/OIM DTS trees, and the separately scoped Journal Entry Tavi discussion draft.
 - [ids/README.md](ids/README.md) — **`ids` stands for XBRL Instance Documents**, not identifier definitions. `ids/tuple/` contains XBRL 2.1 XML sample instances; `ids/oim/` contains xBRL-CSV reports with corresponding JSON metadata. **The JSON metadata is the report entry point**, and the data CSV and metadata are a pair.
 - [Tavi PoC](tavi-poc/README.md) — COR/PLT Journal Entry examples with integer and UUIDv7 occurrence keys.
 

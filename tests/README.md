@@ -1,5 +1,7 @@
 # Reproduction and regression tests
 
+> Business Transactions (BT) is under development and temporarily excluded from this release. The package check requires BT inputs. The published subset alone cannot satisfy the full check.
+
 Identify the relevant test's imports, source version, input fixtures, expected outputs and external Arelle checkout before execution.
 
 | Current checked-in test | Main purpose |

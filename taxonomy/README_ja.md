@@ -2,6 +2,8 @@
 
 # 公開タクソノミ
 
+> Business Transactions（BT）は開発中のため、今回の公開対象から一時的に除外しています。
+
 `taxonomy/`はモデル別の正式HMDに基づくTuple／OIMの独立タクソノミを収録します。Journal Entry Tavi議論用候補は`tavi-poc/`の別scopeです。共通Viewから3形式のインスタンスを生成する統一工程は、このパッケージの範囲外です。
 
 このディレクトリには、独立したXBRL 2.1 Tuple／OIMタクソノミと、実験的なTavi JSONタクソノミを収録しています。
@@ -9,7 +11,6 @@
 ## Tuple／OIM
 
 - [`accounting-entries/`](accounting-entries/) — Accounting Entries（COR）
-- [`business-transactions/`](business-transactions/) — Business Transactions（BTX）
 - [`journal-entries/`](journal-entries/) — 独立した仕訳モデル
 
 用途とbindingに合うentry pointを選択してください。同名conceptがあることを理由に、独立生成されたDTSを無条件に統合しないでください。module namespaceは`https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/{module}`形式であり、ファイル名の日付をnamespace URIに含めません。

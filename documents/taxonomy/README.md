@@ -1,9 +1,10 @@
 # XBRL GL Next split taxonomy
 
-XBRL GL Next publishes Accounting Entries and Business Transactions as separate DTSs. Their canonical generated roots are:
+> Business Transactions (BT) is under development and temporarily excluded from this release.
+
+The published Accounting Entries DTS is located here:
 
 - `taxonomy/accounting-entries/` — 58 generated files
-- `taxonomy/business-transactions/` — 67 generated files
 
 The experimental namespace family is:
 
@@ -13,7 +14,7 @@ https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/experimental/{module}/2026-12-31
 
 The namespace is an experimental project namespace. It does not by itself establish external publication authority.
 
-Canonical semantic-model artefacts are maintained under `semantic-model/FSM/`, `semantic-model/BSM/`, `semantic-model/LHM/`, and `semantic-model/HMD/`. LHM and HMD artefacts use DTS-specific `accounting-entries/` and `business-transactions/` subdirectories for their respective models.
+Canonical semantic-model artefacts are maintained under `semantic-model/FSM/`, `semantic-model/BSM/`, `semantic-model/LHM/`, and `semantic-model/HMD/`. Accounting Entries uses the model-specific accounting-entries/ subdirectory.
 
 Taxonomy-generation datatype inputs are maintained under `definitions/taxonomy/`, and the static `gl-gen` seed is maintained under `tools/taxonomy/gen/`. Per-DTS publication provenance is maintained under `taxonomy/provenance/` outside the generated DTS roots.
 

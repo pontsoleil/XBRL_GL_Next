@@ -1,5 +1,7 @@
 # Semantic model and HMD inputs
 
+> Business Transactions (BT) is under development and temporarily excluded from this release.
+
 The common meaning layer is defined in Taxonomy Framework **Part 1**. **COR** and **BTX** are Shared models; **COR-JPN** specialises COR classes and **BTX-PINT** specialises BTX classes as Aligned extensions governed by **Part 4**. The four model outputs must be treated as independent, self-contained HMD/taxonomy results.
 
 ## Processing and ownership
