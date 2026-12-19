@@ -10,7 +10,7 @@
       "taf": "https://www.xbrl.or.jp/taxonomy/xbrl-gl-next/taf",
       "xbrli": "http://www.xbrl.org/2003/instance",
       "iso4217": "http://www.xbrl.org/2003/iso4217",
-      "ent": "https://example.com/entity/"
+      "ent": "https://example.com/entity"
     },
     "taxonomy": [
       "../../taxonomy/accounting-entries/oim/cor_accountingEntries/cor-all-oim-2026-12-31.xsd"
@@ -18,7 +18,7 @@
   },
   "dimensions": {
     "entity": "ent:EXAMPLE-BUYER-001",
-    "period": "2026-08-11T00:00:00"
+    "period": "2026-08-12T00:00:00"
   },
   "tableTemplates": {
     "structured": {
@@ -37,7 +37,7 @@
         "dEntryDetail": {},
         "documentType": {
           "dimensions": {
-            "concept": "cor:documentType"
+            "concept": "cor:documentInformationDocumentType"
           }
         },
         "creationDate": {
@@ -47,7 +47,7 @@
         },
         "creator": {
           "dimensions": {
-            "concept": "cor:creator"
+            "concept": "cor:documentInformationCreator"
           }
         },
         "documentComment": {
@@ -62,22 +62,22 @@
         },
         "entityPartyName": {
           "dimensions": {
-            "concept": "cor:partyName"
+            "concept": "cor:entityPartyName"
           }
         },
         "entityPartyId": {
           "dimensions": {
-            "concept": "cor:partyId"
+            "concept": "cor:entityPartyId"
           }
         },
         "datePosted": {
           "dimensions": {
-            "concept": "cor:entryDatePosted"
+            "concept": "cor:headerDatePosted"
           }
         },
         "headerEntryDate": {
           "dimensions": {
-            "concept": "cor:headerEntryDate"
+            "concept": "cor:headerEnteredDate"
           }
         },
         "sourceJournal": {
@@ -116,12 +116,12 @@
         },
         "detailDocumentType": {
           "dimensions": {
-            "concept": "cor:detailDocumentType"
+            "concept": "cor:entryDetailDocumentType"
           }
         },
         "detailDocumentNumber": {
           "dimensions": {
-            "concept": "cor:detailDocumentNumber"
+            "concept": "cor:referenceDocumentNumber"
           }
         },
         "documentDate": {
@@ -149,6 +149,21 @@
         "debitCreditIndicator": {
           "dimensions": {
             "concept": "cor:debitCreditIndicator"
+          }
+        },
+        "auditNumber": {
+          "dimensions": {
+            "concept": "cor:auditNumber"
+          }
+        },
+        "accountNumber": {
+          "dimensions": {
+            "concept": "cor:accountNumber"
+          }
+        },
+        "postingDate": {
+          "dimensions": {
+            "concept": "cor:postingDate"
           }
         }
       },
